@@ -1,0 +1,17 @@
+### Add Employee
+POST http://localhost:8080/api/employees
+Content-Type: application/json
+
+{
+  "empID": "E001",
+  "name": "Rohit",
+  "lname": "Pandit",
+  "dob": "2005-02-26",
+  "salary": "50000",
+  "address": "Mumbai",
+  "aadhar": "123456789012",
+  "phone": "9876543210",
+  "email": "rohit@email.com",
+  "education": "BCA",
+  "designation": "Developer"
+}
